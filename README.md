@@ -6,9 +6,17 @@
 * Write and think in 🇰🇷 Korean and 🇺🇸 English
 
 ### 🧰 Tools I use
-<p> <img src="https://skills.syvixor.com/api/icons?i=figma,cursor,github,claudeai,codex,googlegemini,n8n,sql,databricks,supabase,slack,confluence,notion&perline=13" alt="tools" /> </p>
+<p> <img src="https://skills.syvixor.com/api/icons?i=figma,cursor,github,claudeai,codex,googlegemini,n8n,sql,databricks,supabase,cloudflare,slack,confluence,notion&perline=14" alt="tools" /> </p>
 
-Figma · Cursor · GitHub · Claude · Codex · Gemini · Orca · n8n · SQL · Databricks · Supabase · Redash · Amplitude · Slack · Confluence · Notion
+Figma · Cursor · GitHub · Claude · Codex · Gemini · Orca · n8n · SQL · Databricks · Supabase · Cloudflare · Redash · Amplitude · Slack · Confluence · Notion
+
+### 📊 GitHub stats
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cheeeunahn&layout=compact&hide_border=true" height="165" alt="Top languages" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=cheeeunahn&hide_border=true" alt="Commit streak" />
+</p>
 
 <!--
 **cheeeunahn/cheeeunahn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
