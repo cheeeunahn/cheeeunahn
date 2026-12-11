@@ -10,14 +10,6 @@
 
 Figma · Cursor · GitHub · Claude · Codex · Gemini · Orca · n8n · SQL · Databricks · Supabase · Cloudflare · Redash · Amplitude · Slack · Confluence · Notion
 
-### 📊 GitHub stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cheeeunahn&layout=compact&hide_border=true" height="165" alt="Top languages" />
-</p>
-<p>
-  <img src="https://streak-stats.demolab.com?user=cheeeunahn&hide_border=true" alt="Commit streak" />
-</p>
-
 <!--
 **cheeeunahn/cheeeunahn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
