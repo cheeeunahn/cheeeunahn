@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" role="img" aria-labelledby="t d">
+<title id="t">Chee Eun's dive log</title>
+<desc id="d">372 GitHub contributions in the last six months over 34 active days. The busiest week had 70.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b1f4b"/><stop offset="1" stop-color="#4a4e9c"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1c6f9e"/><stop offset=".5" stop-color="#0d3b66"/><stop offset="1" stop-color="#061a33"/></linearGradient>
+  <linearGradient id="lit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7be0ea" stop-opacity=".5"/><stop offset="1" stop-color="#7be0ea" stop-opacity=".12"/></linearGradient>
+  <clipPath id="card"><rect width="840" height="440" rx="16"/></clipPath>
+</defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #fff }
+  .title { font-size: 26px; font-weight: 700 }
+  .label { font-size: 15px; fill: #d3d8ff }
+  .value { font-size: 30px; font-weight: 700; fill: #ffd166 }
+  .axis { font-size: 14px; fill: #a9cbe3 }
+  .note { font-size: 16px; font-weight: 600 }
+  .grid { stroke: #fff; stroke-opacity: .1; stroke-dasharray: 2 6 }
+  .ping { fill: none; stroke: #ffd166; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; animation: ping 2.6s ease-out infinite }
+  .wave { animation: drift 7s linear infinite }
+  .sub { offset-path: path('M52.0,150.0 C67.0,150.0 67.0,150.0 81.9,150.0 C96.9,150.0 96.9,150.0 111.8,150.0 C126.8,150.0 126.8,150.0 141.8,150.0 C156.7,150.0 156.7,150.0 171.7,150.0 C186.6,150.0 186.6,150.0 201.6,150.0 C216.6,150.0 216.6,150.0 231.5,150.0 C246.5,150.0 246.5,308.5 261.4,308.5 C276.4,308.5 276.4,219.8 291.4,219.8 C306.3,219.8 306.3,150.0 321.3,150.0 C336.2,150.0 336.2,209.1 351.2,209.1 C366.2,209.1 366.2,203.7 381.1,203.7 C396.1,203.7 396.1,150.0 411.0,150.0 C426.0,150.0 426.0,166.1 441.0,166.1 C455.9,166.1 455.9,174.2 470.9,174.2 C485.8,174.2 485.8,265.5 500.8,265.5 C515.8,265.5 515.8,150.0 530.7,150.0 C545.7,150.0 545.7,150.0 560.6,150.0 C575.6,150.0 575.6,150.0 590.6,150.0 C605.5,150.0 605.5,338.0 620.5,338.0 C635.4,338.0 635.4,295.0 650.4,295.0 C665.4,295.0 665.4,203.7 680.3,203.7 C695.3,203.7 695.3,211.8 710.2,211.8 C725.2,211.8 725.2,190.3 740.2,190.3 C755.1,190.3 755.1,152.7 770.1,152.7 C785.0,152.7 785.0,160.7 800.0,160.7'); offset-rotate: 0deg; offset-distance: 100%; animation: dive 28s linear infinite }
+  .bubble { fill: #d8f6ff; opacity: 0; animation: rise 2.4s ease-out infinite }
+  .b2 { animation-delay: .8s } .b3 { animation-delay: 1.6s }
+  @keyframes ping { from { transform: scale(1); opacity: .9 } to { transform: scale(3.4); opacity: 0 } }
+  @keyframes drift { to { transform: translateX(80px) } }
+  @keyframes dive { 0% { offset-distance: 0%; opacity: 0 } 3% { opacity: 1 } 90% { offset-distance: 100%; opacity: 1 } 97% { offset-distance: 100%; opacity: 1 } 100% { offset-distance: 100%; opacity: 0 } }
+  @keyframes rise { 0% { transform: translateY(0); opacity: .8 } 100% { transform: translateY(-30px); opacity: 0 } }
+  @media (prefers-reduced-motion: reduce) { .ping, .wave, .sub, .bubble { animation: none } }
+</style>
+<g clip-path="url(#card)">
+  <rect width="840" height="160" fill="url(#sky)"/>
+  <rect y="150" width="840" height="290" fill="url(#sea)"/>
+  <path d="M-80,150 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 q20,-9 40,0 t40,0 V164 H-80 Z" class="wave" fill="#1c6f9e"/>
+  <text x="32" y="56" class="title">Chee Eun's dive log</text>
+  <text x="32" y="82" class="label">Last 6 months · busier week, deeper dive</text>
+  <text x="540" y="58" class="value" text-anchor="end">372</text>
+   <text x="540" y="82" class="label" text-anchor="end">contributions</text>
+  <text x="656" y="58" class="value" text-anchor="end">34</text>
+   <text x="656" y="82" class="label" text-anchor="end">active days</text>
+  <text x="808" y="58" class="value" text-anchor="end">57</text>
+   <text x="808" y="82" class="label" text-anchor="end">best day, Aug 13</text>
+  <line x1="52" x2="800" y1="203.7" y2="203.7" class="grid"/>
+    <text x="42" y="208.7" class="axis" text-anchor="end">20</text>
+<line x1="52" x2="800" y1="257.4" y2="257.4" class="grid"/>
+    <text x="42" y="262.4" class="axis" text-anchor="end">40</text>
+<line x1="52" x2="800" y1="311.1" y2="311.1" class="grid"/>
+    <text x="42" y="316.1" class="axis" text-anchor="end">60</text>
+  <path d="M52.0,150.0 C67.0,150.0 67.0,150.0 81.9,150.0 C96.9,150.0 96.9,150.0 111.8,150.0 C126.8,150.0 126.8,150.0 141.8,150.0 C156.7,150.0 156.7,150.0 171.7,150.0 C186.6,150.0 186.6,150.0 201.6,150.0 C216.6,150.0 216.6,150.0 231.5,150.0 C246.5,150.0 246.5,308.5 261.4,308.5 C276.4,308.5 276.4,219.8 291.4,219.8 C306.3,219.8 306.3,150.0 321.3,150.0 C336.2,150.0 336.2,209.1 351.2,209.1 C366.2,209.1 366.2,203.7 381.1,203.7 C396.1,203.7 396.1,150.0 411.0,150.0 C426.0,150.0 426.0,166.1 441.0,166.1 C455.9,166.1 455.9,174.2 470.9,174.2 C485.8,174.2 485.8,265.5 500.8,265.5 C515.8,265.5 515.8,150.0 530.7,150.0 C545.7,150.0 545.7,150.0 560.6,150.0 C575.6,150.0 575.6,150.0 590.6,150.0 C605.5,150.0 605.5,338.0 620.5,338.0 C635.4,338.0 635.4,295.0 650.4,295.0 C665.4,295.0 665.4,203.7 680.3,203.7 C695.3,203.7 695.3,211.8 710.2,211.8 C725.2,211.8 725.2,190.3 740.2,190.3 C755.1,190.3 755.1,152.7 770.1,152.7 C785.0,152.7 785.0,160.7 800.0,160.7 L800,150 L52,150 Z" fill="url(#lit)"/>
+  <path d="M52.0,150.0 C67.0,150.0 67.0,150.0 81.9,150.0 C96.9,150.0 96.9,150.0 111.8,150.0 C126.8,150.0 126.8,150.0 141.8,150.0 C156.7,150.0 156.7,150.0 171.7,150.0 C186.6,150.0 186.6,150.0 201.6,150.0 C216.6,150.0 216.6,150.0 231.5,150.0 C246.5,150.0 246.5,308.5 261.4,308.5 C276.4,308.5 276.4,219.8 291.4,219.8 C306.3,219.8 306.3,150.0 321.3,150.0 C336.2,150.0 336.2,209.1 351.2,209.1 C366.2,209.1 366.2,203.7 381.1,203.7 C396.1,203.7 396.1,150.0 411.0,150.0 C426.0,150.0 426.0,166.1 441.0,166.1 C455.9,166.1 455.9,174.2 470.9,174.2 C485.8,174.2 485.8,265.5 500.8,265.5 C515.8,265.5 515.8,150.0 530.7,150.0 C545.7,150.0 545.7,150.0 560.6,150.0 C575.6,150.0 575.6,150.0 590.6,150.0 C605.5,150.0 605.5,338.0 620.5,338.0 C635.4,338.0 635.4,295.0 650.4,295.0 C665.4,295.0 665.4,203.7 680.3,203.7 C695.3,203.7 695.3,211.8 710.2,211.8 C725.2,211.8 725.2,190.3 740.2,190.3 C755.1,190.3 755.1,152.7 770.1,152.7 C785.0,152.7 785.0,160.7 800.0,160.7" fill="none" stroke="#8ff0f5" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M0,440 V392 Q110,376 220,390 T440,388 T660,391 T840,384 V440 Z" fill="#04122a"/>
+  <text x="111.8" y="420" class="axis" text-anchor="middle">Jul</text><text x="231.5" y="420" class="axis" text-anchor="middle">Aug</text><text x="381.1" y="420" class="axis" text-anchor="middle">Sep</text><text x="500.8" y="420" class="axis" text-anchor="middle">Oct</text><text x="620.5" y="420" class="axis" text-anchor="middle">Nov</text><text x="770.1" y="420" class="axis" text-anchor="middle">Dec</text>
+  
+  <circle cx="620.5" cy="338.0" r="6" fill="#ffd166"/>
+  <circle cx="620.5" cy="338.0" r="6" class="ping"/>
+  <text x="592.5" y="336.0" class="note" text-anchor="end">Deepest dive: 70 in a week</text>
+  <text x="592.5" y="355.0" class="axis" text-anchor="end">week of Nov 1</text>
+  <g class="sub">
+    <circle class="bubble" cx="-20" cy="-8" r="3"/><circle class="bubble b2" cx="-25" cy="-5" r="2"/><circle class="bubble b3" cx="-16" cy="-10" r="2.4"/>
+    <path d="M-17,0 l-8,-6 v12 z" fill="#e0913a"/>
+    <path d="M-3,-9 v-7 h8 v7 M5,-16 h5" fill="none" stroke="#ffd166" stroke-width="3.5" stroke-linejoin="round"/>
+    <rect x="-19" y="-10" width="38" height="20" rx="10" fill="#ffd166"/>
+    <circle cx="8" cy="-1" r="5" fill="#0d3b66" stroke="#fff" stroke-width="1.8"/>
+    <circle cx="-5" cy="-1" r="3" fill="#0d3b66" stroke="#fff" stroke-width="1.4"/>
+  </g>
+</g>
+</svg>
